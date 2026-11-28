@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erica Ferreira Cosméticos | Perfumes e Skincare Campinas</title>
+  <meta name="description" content="Perfumes nacionais e importados, maquiagem e skincare da Natura, O Boticário e Avon. Entrega pontual no Jardim do Lago e Campinas pelo WhatsApp." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Erica Ferreira Cosméticos — Perfumes, Maquiagem e Skincare em Campinas" />
+  <meta property="og:description" content="Catálogo Natura, O Boticário, Avon e perfumes importados originais com entrega agendada no Jardim do Lago e Campinas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero.jpg" />
+
+  <link rel="stylesheet" href="design-tokens.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- 1. Cabeçalho Fixo -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#topo" aria-label="Erica Ferreira Cosméticos — Início">
+        <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 48" width="245" height="48" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="10" y="18" width="24" height="22" rx="5" />
+            <rect x="17" y="13" width="10" height="5" rx="1" />
+            <path d="M19 9h6" />
+            <path d="M16 25h12" />
+          </g>
+          <text x="46" y="24" fill="currentColor" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.02em">
+            Erica Ferreira
+          </text>
+          <text x="46" y="38" fill="currentColor" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.16em" opacity="0.75">
+            COSMÉTICOS
+          </text>
+        </svg>
+      </a>
+
+      <nav class="nav-group" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#pacotes">Kits &amp; Presentes</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Alternar entre tema claro e escuro">
+            <i data-lucide="sun-moon" aria-hidden="true"></i>
+            <span id="themeLabel">Tema Escuro</span>
+          </button>
+
+          <a class="btn btn-primary" href="https://wa.me/5519991281133" target="_blank" rel="noopener noreferrer">
+            <i data-lucide="message-circle" aria-hidden="true"></i>
+            <span>Pedir pelo WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-actions mobile-controls">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Abrir menu de navegação">
+          <i data-lucide="menu" aria-hidden="true"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menu mobile">
+      <ul>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#pacotes">Kits &amp; Presentes</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+      </ul>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggleMobile" aria-pressed="false" aria-label="Alternar entre tema claro e escuro">
+          <i data-lucide="sun-moon" aria-hidden="true"></i>
+          <span>Alternar Tema</span>
+        </button>
+        <a class="btn btn-primary" href="https://wa.me/5519991281133" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle" aria-hidden="true"></i>
+          <span>Pedir pelo WhatsApp</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- 2. Capa Principal (Hero) 16:9 -->
+    <section id="topo" class="hero-section" aria-label="Capa principal">
+      <div class="container">
+        <div class="hero-box">
+          <img class="hero-media" src="assets/hero.jpg" alt="Frascos de perfumes e cosméticos organizados para entrega em Campinas" />
+          <div class="hero-content">
+            <h1>Perfumes, maquiagem e skincare entregues no horário em Campinas.</h1>
+            <p>Catálogo completo Natura, O Boticário, Avon e perfumes importados originais. Produtos para bebês, jovens, adultos e pele madura com entrega pontual no Jardim do Lago e região.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/5519991281133" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="message-circle" aria-hidden="true"></i>
+                <span>Consultar catálogo no WhatsApp</span>
+              </a>
+              <a class="hero-secondary-link" href="#produtos">Ver categorias de produtos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Números / Prova Social -->
+    <section id="metricas" aria-label="Métricas e diferenciais">
+      <div class="container">
+        <div class="metrics-grid">
+          <article class="card">
+            <h3><i data-lucide="users" aria-hidden="true"></i> 0 a 80 anos</h3>
+            <p>Linhas completas para bebês, jovens, adultos e pele madura.</p>
+          </article>
+
+          <article class="card">
+            <h3><i data-lucide="sparkles" aria-hidden="true"></i> +500 opções</h3>
+            <p>Itens a pronta entrega e sob encomenda das principais marcas.</p>
+          </article>
+
+          <article class="card">
+            <h3><i data-lucide="clock-check" aria-hidden="true"></i> 100% no prazo</h3>
+            <p>Compromisso rigoroso com o horário combinado na sua entrega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Serviços / Produtos -->
+    <section id="produtos" aria-labelledby="titulo-produtos">
+      <div class="container">
+        <h2 id="titulo-produtos">Produtos por Categoria</h2>
+        <div class="products-grid">
+          <article class="card">
+            <img class="product-img" src="assets/servico1.jpg" alt="Frascos de perfumes nacionais e importados lacrados" loading="lazy" />
+            <h3>Perfumaria Nacional e Importada</h3>
+            <p>Fragrâncias masculinas, femininas e infantis. Trabalhamos com os clássicos e lançamentos da Natura, O Boticário, Avon e perfumes importados lacrados com selo de procedência.</p>
+            <div class="card-cta">
+              <a class="inline-action" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20quero%20consultar%20as%20fragr%C3%A2ncias%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer">
+                <span>Consultar fragrâncias disponíveis</span>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="product-img" src="assets/servico2.jpg" alt="Bases, batons, paletas e itens de maquiagem" loading="lazy" />
+            <h3>Maquiagem para Todas as Ocasiões</h3>
+            <p>Bases, corretivos, batons, máscaras de cílios e paletas para todos os tons e tipos de pele. Opções de alta cobertura para eventos ou fórmulas leves para o uso diário.</p>
+            <div class="card-cta">
+              <a class="inline-action" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20quero%20ajuda%20para%20escolher%20meu%20tom%20de%20maquiagem." target="_blank" rel="noopener noreferrer">
+                <span>Escolher meu tom pelo WhatsApp</span>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="product-img" src="assets/servico3.jpg" alt="Hidratantes corporais, protetores solares e séruns faciais" loading="lazy" />
+            <h3>Tratamento de Pele e Cuidados Diários</h3>
+            <p>Hidratantes corporais, protetores solares, sabonetes faciais, séruns anti-idade e linhas suaves testadas dermatologicamente para recém-nascidos e crianças.</p>
+            <div class="card-cta">
+              <a class="inline-action" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20quero%20montar%20uma%20rotina%20de%20cuidados%20com%20a%20pele." target="_blank" rel="noopener noreferrer">
+                <span>Montar rotina de cuidados</span>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Galeria / Portfólio -->
+    <section id="galeria" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <h2 id="titulo-galeria">Galeria de Produtos e Kits</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="assets/galeria1.jpg" alt="Linha infantil e bebê com sabonetes e colônias suaves" loading="lazy" />
+            <figcaption>Linha Infantil e Bebê — Sabonetes, colônias sem álcool e hidratantes suaves para peles sensíveis.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/galeria2.jpg" alt="Kits presenteáveis montados com embalagem e laço" loading="lazy" />
+            <figcaption>Kits Presenteáveis — Caixas montadas na hora para aniversários, Dia das Mães, Dia dos Pais e datas especiais.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/galeria3.jpg" alt="Séruns faciais, hidratantes corporais e protetores solares" loading="lazy" />
+            <figcaption>Skincare e Proteção — Séruns faciais, hidratantes corporais e protetores solares para uso diário.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/galeria4.jpg" alt="Pedidos conferidos e embalados para pronta entrega em Campinas" loading="lazy" />
+            <figcaption>Pronta Entrega em Campinas — Pedidos separados, conferidos e embalados para retirada ou entrega rápida.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Sobre / História -->
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <div class="about-layout">
+          <div>
+            <h2 id="titulo-sobre">Atendimento próximo, variedade real e respeito pelo seu tempo.</h2>
+            <p>A <strong>Erica Ferreira Cosméticos</strong> nasceu no Jardim do Lago, em Campinas, para facilitar o acesso aos produtos de beleza e higiene sem a espera de fretes longos ou falta de estoque.</p>
+            <p>Reunimos em um só lugar as marcas que fazem parte da rotina das famílias brasileiras — <strong>Natura, O Boticário e Avon</strong> — além de uma seleção de <strong>perfumes importados</strong>. Seja para repor o sabonete do bebê, garantir o protetor solar da família ou escolher um perfume marcante, você fala diretamente comigo, tira suas dúvidas antes da compra e recebe seu pedido exatamente no horário combinado.</p>
+            <a class="btn btn-primary" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20gostaria%20de%20falar%20diretamente%20com%20voc%C3%AA." target="_blank" rel="noopener noreferrer">
+              <i data-lucide="message-circle" aria-hidden="true"></i>
+              <span>Falar diretamente com a Erica</span>
+            </a>
+          </div>
+
+          <img class="about-photo" src="assets/sobre.jpg" alt="Seleção de perfumes e cosméticos da Erica Ferreira Cosméticos em Campinas" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Planos / Pacotes -->
+    <section id="pacotes" aria-labelledby="titulo-pacotes">
+      <div class="container">
+        <h2 id="titulo-pacotes">Formatos de Compra e Presentes</h2>
+        <div class="plans-grid">
+          <article class="card plan-card">
+            <h3>Pedido Avulso (Reposição Rápida)</h3>
+            <p class="plan-subtitle">Ideal para compras do dia a dia</p>
+            <ul class="plan-list">
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Acesso a itens a pronta entrega</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Encomenda direta nos ciclos Avon, Natura e O Boticário</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Sem pedido mínimo para retirada no Jardim do Lago</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Pagamento via Pix, dinheiro ou cartão na entrega</span></li>
+            </ul>
+            <div class="card-cta">
+              <a class="btn" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20quero%20fazer%20um%20pedido%20avulso." target="_blank" rel="noopener noreferrer">
+                <span>Fazer pedido avulso</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card plan-card is-featured">
+            <span class="plan-badge">Mais Pedido</span>
+            <h3>Kit Presente Personalizado</h3>
+            <p class="plan-subtitle">Montado conforme o seu orçamento e perfil do presenteado</p>
+            <ul class="plan-list">
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Orientação gratuita para escolha da fragrância ou produto</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Embalagem para presente com sacola e laço inclusos</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Opções de R$ 49,90 a R$ 450,00+ (nacionais ou importados)</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Entrega agendada no endereço do presenteado em Campinas</span></li>
+            </ul>
+            <div class="card-cta">
+              <a class="btn btn-primary" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20quero%20montar%20um%20kit%20presente%20personalizado." target="_blank" rel="noopener noreferrer">
+                <span>Montar um presente agora</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card plan-card">
+            <h3>Rotina Família (0 a 80 anos)</h3>
+            <p class="plan-subtitle">Abastecimento mensal para toda a casa</p>
+            <ul class="plan-list">
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Lista personalizada (infantil, corpo, banho e pele madura)</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Aviso antecipado de promoções e ciclos de desconto</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Reserva garantida dos produtos de uso contínuo</span></li>
+              <li><i data-lucide="check" aria-hidden="true"></i><span>Entrega programada em dia e horário fixos</span></li>
+            </ul>
+            <div class="card-cta">
+              <a class="btn" href="https://wa.me/5519991281133?text=Ol%C3%A1%20Erica%2C%20quero%20montar%20a%20lista%20Rotina%20Fam%C3%ADlia." target="_blank" rel="noopener noreferrer">
+                <span>Montar lista da família</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Depoimentos -->
+    <section id="depoimentos" aria-labelledby="titulo-depoimentos">
+      <div class="container">
+        <h2 id="titulo-depoimentos">Quem Compra e Recomenda</h2>
+        <div class="testimonials-grid">
+          <figure class="testimonial-quote">
+            <blockquote>“Precisava de um presente de última hora para o aniversário da minha mãe e a Erica me atendeu na hora pelo WhatsApp. Mandou opções de kits da Natura e O Boticário, embalou tudo e entregou exatamente às 17h como combinamos.”</blockquote>
+            <footer>— Camila Andrade, moradora do Jardim do Lago</footer>
+          </figure>
+
+          <figure class="testimonial-quote">
+            <blockquote>“Compro os produtos de banho do meu filho de 2 anos e os meus cremes faciais tudo com ela. O diferencial é não ter que ficar esperando dias pelo correio e saber que o horário marcado vai ser cumprido.”</blockquote>
+            <footer>— Rodrigo Vasconcelos, Campinas/SP</footer>
+          </figure>
+
+          <figure class="testimonial-quote">
+            <blockquote>“Tenho 68 anos e gosto de ver e tirar dúvidas antes de comprar meus perfumes e hidratantes. A Erica tem paciência para explicar, traz opções da Avon e importados e nunca atrasa uma entrega.”</blockquote>
+            <footer>— Dona Helena Martins, Parque Prado / Jardim do Lago</footer>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Perguntas Frequentes (FAQ) -->
+    <section id="faq" aria-labelledby="titulo-faq">
+      <div class="container">
+        <h2 id="titulo-faq">Perguntas Frequentes</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>1. Vocês têm produtos a pronta entrega ou apenas por encomenda?</span>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </summary>
+            <p>Trabalhamos das duas formas: mantemos estoque a pronta entrega no Jardim do Lago (perfumes, hidratantes, sabonetes, maquiagens e kits) e fazemos encomendas diretas nos catálogos Natura, O Boticário, Avon e importados.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>2. Como funciona a entrega em Campinas e qual o prazo?</span>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </summary>
+            <p>Pedidos a pronta entrega no Jardim do Lago e bairros vizinhos são entregues no mesmo dia, em horário agendado. Para outras regiões de Campinas, combinamos a melhor janela de entrega no momento do pedido.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>3. Os perfumes importados são originais?</span>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </summary>
+            <p>Sim. Trabalhamos exclusivamente com perfumes importados originais, lacrados de fábrica e com selo de garantia e procedência.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>4. Quais são as formas de pagamento aceitas?</span>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </summary>
+            <p>Aceitamos Pix, dinheiro, cartão de débito e cartão de crédito (com parcelamento conforme o valor da compra), no ato da entrega ou antecipadamente.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. CTA Final & Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <section class="final-cta" aria-labelledby="titulo-cta-final">
+        <h2 id="titulo-cta-final">Precisa de um produto hoje ou quer consultar os catálogos atualizados?</h2>
+        <p>Chame no WhatsApp, informe o que você procura e receba atendimento rápido sem compromisso.</p>
+        <a class="btn btn-primary" href="https://wa.me/5519991281133" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle" aria-hidden="true"></i>
+          <span>Chamar no WhatsApp: (19) 99128-1133</span>
+        </a>
+      </section>
+
+      <div class="footer-top">
+        <a class="brand-link" href="#topo" aria-label="Voltar ao início da página">
+          <svg class="footer-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 48" width="245" height="48" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="10" y="18" width="24" height="22" rx="5" />
+              <rect x="17" y="13" width="10" height="5" rx="1" />
+              <path d="M19 9h6" />
+              <path d="M16 25h12" />
+            </g>
+            <text x="46" y="24" fill="currentColor" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.02em">
+              Erica Ferreira
+            </text>
+            <text x="46" y="38" fill="currentColor" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.16em" opacity="0.75">
+              COSMÉTICOS
+            </text>
+          </svg>
+        </a>
+
+        <a class="btn" href="#topo">
+          <i data-lucide="arrow-up" aria-hidden="true"></i>
+          <span>Voltar ao topo</span>
+        </a>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <h3>Marca</h3>
+          <p>Erica Ferreira Cosméticos — Perfumaria, Maquiagem e Tratamento de Pele (Natura, O Boticário, Avon e Importados).</p>
+        </div>
+
+        <div>
+          <h3><i data-lucide="map-pin" aria-hidden="true"></i> Endereço e Horário</h3>
+          <p>Rua Armando Frederico Renganeschi, 420 — Jardim do Lago, Campinas - SP, CEP 13050-000</p>
+          <p><i data-lucide="clock" aria-hidden="true"></i> Segunda a Sexta, das 09h às 19h | Sábado, das 09h às 15h.</p>
+        </div>
+
+        <div>
+          <h3><i data-lucide="phone" aria-hidden="true"></i> Contato Direto</h3>
+          <p>WhatsApp: <a class="inline-action" href="https://wa.me/5519991281133" target="_blank" rel="noopener noreferrer">(19) 99128-1133</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Erica Ferreira Cosméticos. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="whatsapp-float" href="https://wa.me/5519991281133" target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp (19) 99128-1133">
+    <i data-lucide="message-circle" aria-hidden="true"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    // Menu mobile acessível
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileNav = document.getElementById("mobileNav");
+
+    function closeMobileMenu() {
+      if (!menuToggle || !mobileNav) return;
+      mobileNav.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+
+    if (menuToggle && mobileNav) {
+      menuToggle.addEventListener("click", () => {
+        const isOpen = mobileNav.classList.toggle("is-open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      mobileNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", closeMobileMenu);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && mobileNav.classList.contains("is-open")) {
+          closeMobileMenu();
+          menuToggle.focus();
+        }
+      });
+    }
+
+    // Alternador de Tema Claro / Escuro
+    const themeToggles = [
+      document.getElementById("themeToggle"),
+      document.getElementById("themeToggleMobile")
+    ].filter(Boolean);
+    const themeLabel = document.getElementById("themeLabel");
+
+    function applyTheme(theme) {
+      const isDark = theme === "dark";
+      document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+      themeToggles.forEach((btn) => btn.setAttribute("aria-pressed", String(isDark)));
+      if (themeLabel) {
+        themeLabel.textContent = isDark ? "Tema Claro" : "Tema Escuro";
+      }
+      try {
+        localStorage.setItem("ef_theme", theme);
+      } catch (e) {}
+    }
+
+    const savedTheme = (() => {
+      try {
+        return localStorage.getItem("ef_theme") || "light";
+      } catch (e) {
+        return "light";
+      }
+    })();
+    applyTheme(savedTheme);
+
+    themeToggles.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme");
+        applyTheme(current === "dark" ? "light" : "dark");
+      });
+    });
+
+    // Animação leve de entrada nas seções ao rolar
+    const sections = document.querySelectorAll("main section:not(.hero-section)");
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      sections.forEach((sec) => observer.observe(sec));
+    } else {
+      sections.forEach((sec) => sec.classList.add("is-visible"));
+    }
+  </script>
+</body>
+</html>
